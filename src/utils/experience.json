@@ -1,85 +1,87 @@
 {
     "general": {
         "name": "Alan Antonio Ruiseco Cisneros",
-        "title": "Software Engineer",
-        "about": "Software engineer with experience as DevOps and FullStack JS. Well versed on AWS, serverless, APIs and microservices.",
+        "title": "Platform Engineering | DevOps | Cloud Infrastructure",
+        "about": "Platform and DevOps Engineer with 9+ years of experience across cloud infrastructure, Kubernetes platforms, CI/CD automation, infrastructure as code, and application development. Hands-on experience with AWS, GKE, EKS, Terraform, Terragrunt, Azure DevOps, and GitOps workflows.",
         "phone": "8713478759",
         "email": "alan_antoniorc@outlook.com"
     },
     "experience": [
         {
             "id": 1,
+            "company": "NTT DATA",
+            "title": "Platform Engineering SR",
+            "startDate": "August 2024",
+            "endDate": "Present",
+            "description": [
+                "Migrated Terraform modules across GitHub organizations, improving infrastructure code reusability and maintainability.",
+                "Enhanced Terraform, Terragrunt, and Launch CLI automation through module development, testing, and CI/CD improvements.",
+                "Designed and maintained enterprise Azure DevOps pipeline templates, including access management, security features, and application-team onboarding.",
+                "Built a GKE development platform integrating Argo CD, External Secrets Operator, and dynamic Azure DevOps agents.",
+                "Implemented container image validation and attestation workflows to strengthen software supply-chain security.",
+                "Managed GitOps-driven platform upgrades and developed Grafana dashboards to improve infrastructure observability and troubleshooting."
+            ]
+        },
+        {
+            "id": 2,
             "company": "GBG PLC",
             "title": "Senior DevOps",
             "startDate": "January 2024",
-            "endDate": "Today",
+            "endDate": "August 2024",
             "description": [
-                "Collaborate on migration into EKS.",
-                "Automate services recovery. ",
-                "Process documentation. ",
-                "Monitoring and troubleshooting. ",
-                "Upgrade and migrate servers. "
+                "Migrated applications to AWS EKS, containerizing workloads and developing Helm charts for declarative deployments.",
+                "Automated application recovery using Kubernetes health probes and alert-driven remediation.",
+                "Implemented ELK-based observability and improved operational troubleshooting; managed infrastructure upgrades and documented CI/CD procedures."
             ]
         },
         {
             "id": 3,
-            "company": "Luxoft",
-            "title": "Senior DevOps",
+            "company": "Luxoft Mexico",
+            "title": "Senior DevOps Engineer",
             "startDate": "September 2023",
             "endDate": "December 2023",
             "description": [
-                "Orchestrate and create CI with Harness. ",
-                "Create and manage infrastructure with Terraform. ",
-                "Deploy applications and services on ECS. ",
-                "Develop python functions to manage data with AWS Lambda and SQS. ",
-                "Administrate and generate infrastructure with Terraform ",
-                "Manage CI process with Drone CI. "
+                "Built and maintained CI/CD workflows using Harness and Drone CI.",
+                "Provisioned AWS infrastructure with Terraform.",
+                "Deployed applications on ECS.",
+                "Developed Python serverless workflows using AWS Lambda and SQS."
             ]
         },
         {
             "id": 4,
-            "company": "Luxoft",
-            "title": "DevOps",
+            "company": "Luxoft Mexico",
+            "title": "DevOps Engineer",
             "startDate": "July 2021",
             "endDate": "August 2023",
             "description": [
-                "Maintaining Jenkins deployments across DEV, QA and PROD environments. ",
-                "Monitoring and troubleshooting vulnerabilities in the packages versions used in the projects. ",
-                "Migrating or creating as needed Github Actions deployments on ECS with CloudFormation. ",
-                "Correct and prevent attacks configuring property rules and protection of the web applications with Akamai. ",
-                "Collaborated on onboarding process of the projects into Spinnaker new deploy and release standards for Kubernetes. ",
-                "Created ECS deployments with Jenkins for services and applications. ",
-                "Bash scripting to manage, troubleshoot and automate process and common tasks across multiple instances. ",
-                "Mentoring new team members on the common tasks from the team, and also providing knowledge transfer over the applications stack. "
+                "Managed Jenkins CI/CD deployments across development, QA, and production environments.",
+                "Implemented AWS ECS deployments using GitHub Actions, Jenkins, and CloudFormation.",
+                "Improved application security through Akamai protection rules and vulnerability management.",
+                "Contributed to Kubernetes deployment standards using Spinnaker.",
+                "Automated operational tasks with Bash."
             ]
         },
         {
             "id": 5,
             "company": "Softtek",
-            "title": "Software Developer",
+            "title": "Full Stack Developer",
             "startDate": "January 2021",
             "endDate": "July 2021",
             "description": [
-                "Developed an ETL workflow to interconnect a third party tool and provide data using Serverless to build the Step Functions to orchestrate several Node Js AWS Lambdas over AWS.",
-                "Used docker-compose to generate a template to emulate AWS locally using LocalStack. "
+                "Developed serverless ETL workflows using AWS Lambda to integrate third-party services.",
+                "Built local AWS development environments using Docker Compose and LocalStack."
             ]
         },
         {
             "id": 6,
             "company": "Tyson Foods",
-            "title": "Developer Applications - CI CD Orchestration Team",
+            "title": "Developer Applications - CI/CD Orchestration Team",
             "startDate": "October 2020",
             "endDate": "December 2020",
             "description": [
-                "Led AWS resources integration with the current applications and with new developments. ",
-                "Scripted Terraform to deploy integrated AWS RDS, S3, Lambda, Cloud Watch and API Gateway. ",
-                "Templated reusable use cases and automated the implementation process with Terraform. ",
-                "Collaborated on the standarized use of Git as a versioning tool and defining the branching strategies. ",
-                "Performed maintenance and updated Gitlab CI scripts to be implemented to deploy AWS Lambda functions using Serverless. ",
-                "Migrated Cloud Formation scripts to Terraform. ",
-                "Implemented CloudWatch with Glue workflow and Lambdas to automate and track execution deployed. ",
-                "Develop containerized APIs and web apps on Javascript with Docker. ",
-                "Scripted whole process to setup NodeJs deployment over AWS with Terraform. "
+                "Automated AWS infrastructure provisioning using Terraform, migrating existing CloudFormation resources.",
+                "Maintained GitLab CI/CD workflows for AWS Lambda deployments.",
+                "Implemented AWS automation using CloudWatch, Glue, and Lambda."
             ]
         },
         {
@@ -89,18 +91,15 @@
             "startDate": "August 2018",
             "endDate": "October 2020",
             "description": [
-                "Performed enhancements for applications with VB and C# and bug fixes reducing the incidents and issues for the users. ",
-                "Developed and deployed Node Js AWS Lambdas using Terraform and Serverless to provide data feed for mobile and web applications. ",
-                "Developed containerized Node Js microservices and REST APIs for mobile and web applications using Docker and Kubernetes over AWS EKS. ",
-                "Developed features and updates for cloud web apps built with React JS and Node JS. ",
-                "Performed deployments from Dev to Prod using Jenkins, by setting up the groovy script for the pipelines implementation and providing support and maintenance to those across several cloud native projects in the organization. ",
-                "Configured VPC, Security Groups, Roles and Policies as needed over AWS. ",
-                "Tracked splunk logs from kubernetes jobs and APIs executions. "
+                "Developed and maintained enterprise applications using VB, C, JavaScript, React, and Node.js.",
+                "Built serverless applications and REST APIs using AWS Lambda, EKS, and Terraform.",
+                "Automated application deployments across development and production environments using Jenkins and Groovy.",
+                "Managed AWS networking and security configurations, including VPCs, security groups, IAM roles, and policies."
             ]
         },
         {
             "id": 8,
-            "company": "Abacus IT",
+            "company": "Abacus IT Solutions S. de R.L. de C.V.",
             "title": "Java Developer",
             "startDate": "July 2017",
             "endDate": "August 2018",

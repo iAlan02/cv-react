@@ -1,19 +1,90 @@
 header {
-    background-color: #00000000;
-    padding: 50px 20px;
-    text-align: center;
-    box-shadow: 0 0 20px #00000033;
-    margin: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #ffffff;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 3.5rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, rgb(20 34 52 / 96%), rgb(13 23 36 / 96%));
+  box-shadow: 0 1.5rem 4rem rgb(0 0 0 / 22%);
 }
 
 .profile {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin: 20px auto;
+  width: clamp(6.5rem, 17vw, 10.5rem);
+  aspect-ratio: 1;
+  border: 3px solid rgb(156 235 212 / 72%);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 0.5rem rgb(156 235 212 / 8%);
+}
+
+.intro {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.65rem;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.intro h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.title {
+  margin: 0.8rem 0 1.4rem;
+  color: var(--muted);
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+  line-height: 1.5;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: #d7e4eb;
+  font-size: 0.86rem;
+  text-decoration: none;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.links a:hover {
+  border-color: rgb(156 235 212 / 55%);
+  background: rgb(156 235 212 / 8%);
+  color: var(--accent);
+}
+
+.links svg {
+  flex: none;
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  header {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
 }

@@ -1,22 +1,24 @@
 import classes from "./ExperienceItem.module.css";
-import { motion } from "framer-motion";
 
-const ExperienceItem = (props) => {
+const ExperienceItem = ({ title, company, startDate, endDate, onSelect }) => {
   return (
-    <motion.div
-      className="container"
-      whileHover={{ scale: 1.2, rotate: 90 }}
-      whileTap={{ scale: 0.8, rotate: -90, borderRadius: "100%" }}
-      onClick={props.modalHandler}
-    >
-      <li className={classes.card}>
-        <p className={classes.author}>{props.title}</p>
-        <p className={classes.text}>{props.company}</p>
-        <p className={classes.author}>
-          {props.startDate} - {props.endDate}
-        </p>
-      </li>
-    </motion.div>
+    <li>
+      <button
+        type="button"
+        className={classes.card}
+        onClick={onSelect}
+        aria-haspopup="dialog"
+      >
+        <span className={classes.dates}>
+          {startDate} <span aria-hidden="true">—</span> {endDate}
+        </span>
+        <span className={classes.title}>{title}</span>
+        <span className={classes.company}>{company}</span>
+        <span className={classes.action}>
+          View role details <span aria-hidden="true">↗</span>
+        </span>
+      </button>
+    </li>
   );
 };
 

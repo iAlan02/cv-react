@@ -1,35 +1,27 @@
 .details {
-    padding: 1rem;
-    width: 30rem;
-    overflow: auto;
+  padding: 0 1.5rem 1.5rem;
 }
 
-.author {
-    font-size: 0.8rem;
-    font-weight: bold;
-    color: #543280;
-    margin: 0;
-    text-transform: uppercase;
+.meta {
+  margin: 0 0 1.25rem;
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 650;
 }
 
-.text {
-    white-space: pre-wrap;
-    font-size: 1.25rem;
-    margin: 0.25rem 0 0 0;
-    color: #593884;
-    font-style: italic;
+.details ul {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #d4dfe6;
+  line-height: 1.65;
 }
 
-.details a {
-    text-decoration: none;
+.details li {
+  padding-left: 0.2rem;
 }
 
-.progress-bar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 10px;
-    background: var(--red);
-    transform-origin: 0%;
+.details li::marker {
+  color: var(--accent);
 }

@@ -1,12 +1,15 @@
 import { ImProfile } from "react-icons/im";
+import classes from "./ProfessionalResume.module.css";
+
 const ProfessionalResume = (props) => {
   return (
-    <>
-      <h2>
-        <ImProfile />
-      </h2>
+    <section className={classes.summary} aria-labelledby="summary-heading">
+      <div className={classes.heading}>
+        <ImProfile aria-hidden="true" />
+        <h2 id="summary-heading">Profile</h2>
+      </div>
       <p>{props.about}</p>
-    </>
+    </section>
   );
 };
 

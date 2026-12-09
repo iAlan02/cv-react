@@ -1,15 +1,17 @@
 import classes from "./ExperienceDetails.module.css";
 
-const ExperienceDetails = (props) => {
-
+const ExperienceDetails = ({ company, startDate, endDate, details }) => {
   return (
-    <main className={classes.details}>
+    <div className={classes.details}>
+      <p className={classes.meta}>
+        {company} <span aria-hidden="true">·</span> {startDate}–{endDate}
+      </p>
       <ul>
-        {props.details.map((desc) => (
-          <p key={desc}>{desc}</p>
+        {details.map((desc) => (
+          <li key={desc}>{desc}</li>
         ))}
       </ul>
-    </main>
+    </div>
   );
 };
 
