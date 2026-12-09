@@ -1,6 +1,4 @@
-import { CgProfile } from "react-icons/cg";
-import { FcCellPhone } from "react-icons/fc";
-import { AiOutlineMail } from "react-icons/ai";
+import { FaEnvelope, FaGithub, FaGlobe, FaLinkedin, FaPhone } from "react-icons/fa";
 import profile from "../assets/profile.jpg";
 
 import classes from "./MainHeader.module.css";
@@ -8,23 +6,30 @@ import classes from "./MainHeader.module.css";
 const MainHeader = (props) => {
   return (
     <header className={classes.header}>
-      <h1>
-        <div>        
-          <img src={profile} alt="profile pic" className={classes.profile} />
-        </div>
-        {props.name}
-      </h1>
-      <h2>Contact</h2>
-
-      <ul>
-        <li>
-          <AiOutlineMail /> {props.email}
-        </li>
-        <li>
-          <FcCellPhone />
-          {props.phone}
-        </li>
-      </ul>
+      <img src={profile} alt="Alan Ruiseco" className={classes.profile} />
+      <div className={classes.intro}>
+        <p className={classes.eyebrow}>Platform · DevOps · Cloud</p>
+        <h1>{props.name}</h1>
+        <p className={classes.title}>{props.title}</p>
+        <nav className={classes.links} aria-label="Contact and profiles">
+          <a href={`mailto:${props.email}`}>
+            <FaEnvelope aria-hidden="true" />
+            {props.email}
+          </a>
+          <a href={`tel:${props.phone}`}>
+            <FaPhone aria-hidden="true" />
+            {props.phone}
+          </a>
+          <a href={props.linkedin} target="_blank" rel="noreferrer">
+            <FaLinkedin aria-hidden="true" />
+            LinkedIn
+          </a>
+          <a href={props.github} target="_blank" rel="noreferrer">
+            <FaGithub aria-hidden="true" />
+            GitHub
+          </a>
+        </nav>
+      </div>
     </header>
   );
 };

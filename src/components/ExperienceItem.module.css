@@ -1,85 +1,62 @@
-/* Global Styles */
-
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-}
-
-
-/* Card Styles */
-
 .card {
-    margin: 1rem 0;
-    padding: 1rem;
-    background-color: rgb(84, 190, 190);
-    border-radius: 8px;
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
-    animation: animate-in 1s ease-out forwards;
-    border-color: aliceblue;
+  display: flex;
+  width: 100%;
+  min-height: 12.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: linear-gradient(145deg, var(--surface-raised), var(--surface));
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease;
 }
 
-.card a {
-    text-decoration: none;
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgb(156 235 212 / 58%);
 }
 
-.author {
-    font-size: 0.8rem;
-    font-weight: bold;
-    color: #543280;
-    margin: 0;
-    text-transform: uppercase;
+.card:active {
+  transform: translateY(0);
 }
 
-.text {
-    white-space: pre-wrap;
-    font-size: 1.25rem;
-    margin: 0.25rem 0 0 0;
-    color: #593884;
-    font-style: italic;
+.dates {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
-.container {
-    width: 150px;
-    height: 150px;
-    background: white;
-    border-radius: 30px;
+.title {
+  margin-top: 1.05rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
-
-/* Media Queries */
-
-@media only screen and (min-width: 768px) {
-    .container {
-        width: 250px;
-        height: 250px;
-    }
+.company {
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
-@media only screen and (min-width: 992px) {
-    .container {
-        width: 350px;
-        height: 350px;
-    }
+.action {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 1.2rem;
+  color: #c7d7e0;
+  font-size: 0.82rem;
 }
 
-@media only screen and (min-width: 1200px) {
-    .container {
-        width: 450px;
-        height: 450px;
-    }
-}
-
-
-/* Animations */
-
-@keyframes animate-in {
-    from {
-        opacity: 0;
-        transform: translateY(1rem);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.action span {
+  color: var(--accent);
 }
